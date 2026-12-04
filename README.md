@@ -10,7 +10,7 @@ I'm a Senior Marketing Risk Analyst at Vervent, based in Sioux Falls, South Dako
 - **Marketing analytics:** acquisition funnels, campaign ROI, customer lifetime value, and acquisition costs
 - **Business intelligence:** dashboards, data models, and presentation-ready reporting
 - **Automation:** recurring report distribution and internal alerts using Microsoft Power Automate
-- **AI-assisted analysis:** using ChatGPT, Claude, and Claude Code to support analysis, visualization, and reporting
+- **Analysis and reporting tools:** using ChatGPT, Claude, and Claude Code to support analysis, visualization, and reporting
 
 ## Tools
 
